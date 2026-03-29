@@ -1,0 +1,78 @@
+# Compiled binaries and object files
+*.obj
+*.o
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+*.pdb
+
+# IDE and Editor files
+.vs/
+.vscode/
+*.vcxproj.user
+*.sln.DotSettings
+*.csproj.user
+*.suo
+*.aps
+*.ilk
+.idea/
+*.swp
+*.swo
+*.swn
+*~
+
+# Build output directories
+Debug/
+Release/
+x64/
+x86/
+build/
+dist/
+.dist/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+*.bak
+*.backup
+*.old
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+*.lnk
+
+# Dependencies cache
+node_modules/
+*.lock
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Core dumps
+core
+
+# Local environment variables
+.env
+.env.local
+
+# IDE workspaces
+.settings/
+.project
+.classpath
+
+# Misc
+*.stackdump
